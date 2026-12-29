@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="MANO — تطبيقات وألعاب مانو. حمّل لعبة MANO Laser War وتطبيق MANO للتحكم في الراوتر وتطبيق Camera كاميرا كاملة وتطبيق MANO Widgets ودجتس زجاجية.">
+<meta name="description" content="MANO — تطبيقات وألعاب مانو. حمّل لعبة MANO Laser War وتطبيق MANO للتحكم في الراوتر وتطبيق Camera كاميرا كاملة وتطبيق MANO Widgets ودجتس زجاجية وتطبيق MANO AI بيجمع أدوات الذكاء الاصطناعي.">
 <link rel="icon" href="data:,">
 <title>MANO — تطبيقات وألعاب مانو</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -290,6 +290,7 @@ footer b{color:var(--text);direction:ltr;unicode-bidi:embed}
 .card-art.router{background:#fff}
 .card-art.camera{background:linear-gradient(180deg,#e5e5ea,#c7c7cc)}
 .card-art.widgets{background:radial-gradient(280px 180px at 30% 20%,rgba(125,211,252,.35),transparent 70%),radial-gradient(240px 180px at 80% 90%,rgba(240,171,252,.28),transparent 70%),linear-gradient(160deg,#12314d,#0a1424)}
+.card-art.manoai{background:radial-gradient(280px 180px at 30% 20%,rgba(167,139,250,.4),transparent 70%),radial-gradient(240px 180px at 80% 90%,rgba(0,194,168,.3),transparent 70%),linear-gradient(160deg,#241a5e,#0b1020)}
 .camera-icon{width:190px;height:190px;border-radius:42px;background:linear-gradient(180deg,#f2f2f7,#c7c7cc);display:grid;place-items:center;box-shadow:0 30px 60px -28px rgba(0,0,0,.85)}
 .card-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
 .card-meta{display:flex;gap:8px;flex-wrap:wrap}
@@ -331,6 +332,7 @@ footer b{color:var(--text);direction:ltr;unicode-bidi:embed}
       <a href="#/router">التطبيق</a>
       <a href="#/camera">الكاميرا</a>
       <a href="#/widgets">الودجتس</a>
+      <a href="#/mano-ai">الذكاء الاصطناعي</a>
     </nav>
   </div>
 </header>
@@ -427,6 +429,23 @@ footer b{color:var(--text);direction:ltr;unicode-bidi:embed}
               <div class="card-meta"><span class="pill type-app">تطبيق</span><span class="pill">أحدث نسخة <span class="latin" dir="ltr">2.0</span></span><span class="pill">أندرويد</span></div>
               <h2><span class="latin" dir="ltr">MANO Widgets</span> — ودجتس زجاجية</h2>
               <p>20 ودجت زجاجية سوداء فخمة: ساعات عقارب وخط عربي، صلاة بأشكال كتير، طقس أسبوع، ماتشات لايف، تطبيقات وبطاريات أجهزة وملاحظات وجهات اتصال — ثيمات وخلفيات عربية وNow Bar.</p>
+              <span class="open">التفاصيل والتحميل ←</span>
+            </div>
+          </a>
+
+          <a class="card" href="#/mano-ai" aria-label="تفاصيل تطبيق MANO AI بيجمع أدوات الذكاء الاصطناعي">
+            <div class="card-art manoai" aria-hidden="true">
+              <svg width="190" height="130" viewBox="0 0 190 130" fill="none">
+                <path d="M95 18 L104 52 L138 61 L104 70 L95 104 L86 70 L52 61 L86 52 Z" fill="#fff"/>
+                <path d="M146 22 L149 34 L161 37 L149 40 L146 52 L143 40 L131 37 L143 34 Z" fill="#fff" opacity=".85"/>
+                <circle cx="42" cy="96" r="7" fill="#4285F4"/><circle cx="72" cy="108" r="7" fill="#10A37F"/>
+                <circle cx="102" cy="96" r="7" fill="#D97757"/><circle cx="132" cy="108" r="7" fill="#8B5CF6"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <div class="card-meta"><span class="pill type-app">تطبيق</span><span class="pill">أحدث نسخة <span class="latin" dir="ltr">1.0</span></span><span class="pill">أندرويد</span></div>
+              <h2><span class="latin" dir="ltr">MANO AI</span> — كل الذكاء الاصطناعي في برنامج واحد</h2>
+              <p>اسأل سؤال واحد وإجابات جيميناي وشات جي بي تي وكلود ومانوس تتجمع قدامك، مع تلخيص ومقارنة بين الإجابات — كل أداة بمفتاحك انت.</p>
               <span class="open">التفاصيل والتحميل ←</span>
             </div>
           </a>
@@ -1186,12 +1205,82 @@ footer b{color:var(--text);direction:ltr;unicode-bidi:embed}
     </section>
   </div>
 
+  <!-- ================= تفاصيل تطبيق MANO AI ================= -->
+  <div class="view" id="view-mano-ai" hidden>
+    <div class="wrap backbar"><a class="back" href="#/">→ رجوع لكل التطبيقات والألعاب</a></div>
+    <div class="detail-head">
+      <div class="wrap">
+        <div>
+          <p class="studio">تطبيق أندرويد · ذكاء اصطناعي</p>
+          <h1><span class="game-name latin" dir="ltr">MANO AI</span><span class="sub" style="color:var(--cyan)">كل الأدوات في برنامج واحد</span></h1>
+          <p class="lede">اسأل سؤال واحد، وإجابات جيميناي وشات جي بي تي وكلود ومانوس تتجمع قدامك في كروت، ودوس «لخّص وقارن» عشان تعرف المتفق عليه والمختلف وأدق إجابة. كل أداة بمفتاح API بتاعك انت، وبيتخزن مشفر على تلفونك بس.</p>
+          <ul class="badges">
+            <li>أحدث نسخة <b class="latin" dir="ltr">1.0</b></li>
+            <li>Gemini · ChatGPT · Claude · Manus</li>
+            <li>أندرويد</li>
+            <li>عربي</li>
+            <li>مفاتيح مشفرة</li>
+          </ul>
+          <div class="cta">
+            <a class="btn btn-main" href="#" id="manoai-download" download="MANO-AI-v1.0.apk">
+              تحميل MANO AI <span class="latin" dir="ltr">1.0</span> <small>APK · ‏140KB تقريبًا</small>
+            </a>
+          </div>
+          <p class="dl-note">ملف <b>APK</b> للأندرويد — ثبّته مباشرة من المتصفح، وبعدين حط مفاتيحك من الإعدادات. مفتاح جيميناي مجاني وهو أسرع بداية.</p>
+          <p class="maker" dir="ltr">by <b>abdelrhman mostafa nagy</b></p>
+        </div>
+        <div class="phone-zone"><div class="router-icon" style="background:linear-gradient(160deg,#241a5e,#0b1020)" role="img" aria-label="أيقونة تطبيق MANO AI: نجمة ذكاء اصطناعي">
+          <svg width="130" height="130" viewBox="0 0 190 130" fill="none" aria-hidden="true">
+            <path d="M95 10 L105 50 L145 60 L105 70 L95 110 L85 70 L45 60 L85 50 Z" fill="#fff"/>
+            <circle cx="55" cy="112" r="7" fill="#4285F4"/><circle cx="85" cy="120" r="7" fill="#10A37F"/>
+            <circle cx="115" cy="112" r="7" fill="#D97757"/><circle cx="145" cy="120" r="7" fill="#8B5CF6"/>
+          </svg>
+        </div></div>
+      </div>
+    </div>
+
+    <section aria-labelledby="manoai-feat-h">
+      <div class="wrap">
+        <h2 id="manoai-feat-h">إيه اللي في التطبيق؟</h2>
+        <p class="sec-lede">سؤال واحد لكل الأدوات في نفس الوقت، وكل إجابة في كارت بلون أداتها.</p>
+        <div class="features">
+          <article class="feature"><h3>أربع أدوات + مخصصة</h3><p>جيميناي وشات جي بي تي وكلود ومانوس، وكمان أي أداة متوافقة مع OpenAI برابط ومفتاح ونموذج من عندك.</p></article>
+          <article class="feature"><h3>تلخيص ومقارنة</h3><p>زرار «لخّص وقارن الإجابات» بيجمع المتفق عليه والمختلف ويقولك أدق إجابة وليه.</p></article>
+          <article class="feature"><h3>مفاتيحك مشفرة</h3><p>كل مفتاح بيتخزن مشفر على تلفونك بس وبيتبعت للأداة نفسها بس وقت السؤال، مع زرار اختبار لكل مفتاح.</p></article>
+          <article class="feature"><h3>صوت وسجل</h3><p>اسأل بصوتك بالعربي، وكل أسئلتك وإجاباتها بتتخزن في السجل على تلفونك.</p></article>
+          <article class="feature"><h3>نسخ ومشاركة</h3><p>انسخ أو شارك أي إجابة لوحدها، أو انسخ السؤال وكل الإجابات مرة واحدة.</p></article>
+          <article class="feature"><h3>تحكم كامل</h3><p>شغّل واقفل أي أداة بدوسة، وغيّر اسم النموذج لكل أداة من الإعدادات.</p></article>
+        </div>
+        <div class="notice" role="note">
+          <p><b>بصراحة:</b> البرنامج ما فيهوش مفاتيح جاهزة — كل أداة محتاجة مفتاح API بتاعك انت. مفتاح جيميناي مجاني من Google AI Studio، أما شات جي بي تي وكلود ومانوس فغالبًا محتاجين رصيد أو اشتراك عندهم. مانوس وكيل بيشتغل على المهمة فإجابته بتاخد وقت أطول من الباقيين.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" aria-labelledby="manoai-ver-h">
+      <div class="wrap">
+        <h2 id="manoai-ver-h">سجل النسخ</h2>
+        <p class="sec-lede">أحدث نسخة هي اللي تنزّلها.</p>
+        <div class="versions">
+          <article class="version latest">
+            <div class="vnum">1.0<small>الأحدث</small></div>
+            <div>
+              <h3>MANO AI</h3>
+              <p>أول نسخة: جيميناي وشات جي بي تي وكلود ومانوس وأداة مخصصة في برنامج واحد، سؤال واحد وإجابات متجمعة، تلخيص ومقارنة، مفاتيح مشفرة على التلفون، إدخال صوتي وسجل. by abdelrhman mostafa nagy</p>
+              <p class="meta">MANO AI APK · ‏140KB تقريبًا (140,204 بايت)</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </div>
+
 </main>
 
 <footer>
   <div class="wrap">
     <div class="flogo"><span class="latin" dir="ltr">MANO</span> — تطبيقات وألعاب مانو</div>
-    <p>الموقع واللعبة صُنعا بواسطة <b>abdelrhman mostafa nagy</b> · تطبيق الراوتر صُنع بواسطة <b>abdelrhman mostafa sabry</b> · تطبيق <span dir="ltr">Camera</span> صُنع بواسطة <b>abdelrhman mostafa nagy</b> · تطبيق <span dir="ltr">MANO Widgets</span> صُنع بواسطة <b>abdelrhman mostafa nagy</b></p>
+    <p>الموقع واللعبة صُنعا بواسطة <b>abdelrhman mostafa nagy</b> · تطبيق الراوتر صُنع بواسطة <b>abdelrhman mostafa sabry</b> · تطبيق <span dir="ltr">Camera</span> صُنع بواسطة <b>abdelrhman mostafa nagy</b> · تطبيق <span dir="ltr">MANO Widgets</span> صُنع بواسطة <b>abdelrhman mostafa nagy</b> · تطبيق <span dir="ltr">MANO AI</span> صُنع بواسطة <b>abdelrhman mostafa nagy</b></p>
     <p>دوس على أي كارت، نزّل، وابعت اللينك لصحابك.</p>
   </div>
 </footer>
@@ -1205,6 +1294,7 @@ footer b{color:var(--text);direction:ltr;unicode-bidi:embed}
     '#/router': 'view-router',
     '#/camera': 'view-camera',
     '#/widgets': 'view-widgets',
+    '#/mano-ai': 'view-mano-ai',
     // legacy anchors from the old single-game page
     '#game': 'view-laser-war', '#how': 'view-laser-war', '#versions': 'view-laser-war'
   };
@@ -1213,7 +1303,8 @@ footer b{color:var(--text);direction:ltr;unicode-bidi:embed}
     'view-laser-war': 'MANO Laser War — تطبيقات وألعاب مانو',
     'view-router': 'MANO للتحكم في الراوتر — تطبيقات وألعاب مانو',
     'view-camera': 'Camera — كاميرا كاملة — تطبيقات وألعاب مانو',
-    'view-widgets': 'MANO Widgets — ودجتس زجاجية — تطبيقات وألعاب مانو'
+    'view-widgets': 'MANO Widgets — ودجتس زجاجية — تطبيقات وألعاب مانو',
+    'view-mano-ai': 'MANO AI — كل الذكاء الاصطناعي في برنامج واحد — تطبيقات وألعاب مانو'
   };
   function show() {
     var id = routes[location.hash] || 'view-home';
@@ -1255,6 +1346,8 @@ document.querySelectorAll('a[data-dl]').forEach(function (a) {
 });
 </script>
 <script src="mano-widgets-apk.js"></script>
+<script src="mano-ai-apk.js"></script>
+<script>document.getElementById("manoai-download").href=window.MANO_AI_APK;</script>
 <script>document.getElementById("widgets-download").href=window.MANO_WIDGETS_APK;</script>
 </body>
 </html>
