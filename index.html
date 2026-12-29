@@ -290,7 +290,7 @@ footer b{color:var(--text);direction:ltr;unicode-bidi:embed}
 .card-art.router{background:#fff}
 .card-art.camera{background:linear-gradient(180deg,#e5e5ea,#c7c7cc)}
 .card-art.widgets{background:radial-gradient(280px 180px at 30% 20%,rgba(125,211,252,.35),transparent 70%),radial-gradient(240px 180px at 80% 90%,rgba(240,171,252,.28),transparent 70%),linear-gradient(160deg,#12314d,#0a1424)}
-.card-art.manoai{background:radial-gradient(280px 180px at 30% 20%,rgba(167,139,250,.4),transparent 70%),radial-gradient(240px 180px at 80% 90%,rgba(0,194,168,.3),transparent 70%),linear-gradient(160deg,#241a5e,#0b1020)}
+.card-art.manoai{background:radial-gradient(280px 180px at 50% 30%,rgba(255,252,244,.95),transparent 70%),linear-gradient(160deg,#fff8eb,#f6d6be)}
 .camera-icon{width:190px;height:190px;border-radius:42px;background:linear-gradient(180deg,#f2f2f7,#c7c7cc);display:grid;place-items:center;box-shadow:0 30px 60px -28px rgba(0,0,0,.85)}
 .card-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
 .card-meta{display:flex;gap:8px;flex-wrap:wrap}
@@ -436,14 +436,23 @@ footer b{color:var(--text);direction:ltr;unicode-bidi:embed}
           <a class="card" href="#/mano-ai" aria-label="تفاصيل تطبيق MANO AI بيجمع أدوات الذكاء الاصطناعي">
             <div class="card-art manoai" aria-hidden="true">
               <svg width="190" height="130" viewBox="0 0 190 130" fill="none">
-                <path d="M95 18 L104 52 L138 61 L104 70 L95 104 L86 70 L52 61 L86 52 Z" fill="#fff"/>
-                <path d="M146 22 L149 34 L161 37 L149 40 L146 52 L143 40 L131 37 L143 34 Z" fill="#fff" opacity=".85"/>
-                <circle cx="42" cy="96" r="7" fill="#4285F4"/><circle cx="72" cy="108" r="7" fill="#10A37F"/>
-                <circle cx="102" cy="96" r="7" fill="#D97757"/><circle cx="132" cy="108" r="7" fill="#8B5CF6"/>
+                <defs><linearGradient id="manoai-m-grad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#6c5ce7"/><stop offset="1" stop-color="#00b2a0"/>
+                </linearGradient></defs>
+                <ellipse cx="52" cy="86" rx="13" ry="24" fill="#e9dbc2"/>
+                <rect x="58" y="14" width="74" height="106" rx="36" fill="#e9dbc2"/>
+                <ellipse cx="138" cy="86" rx="13" ry="24" fill="#e9dbc2"/>
+                <rect x="70" y="30" width="50" height="40" rx="19" fill="#fff1d8"/>
+                <circle cx="84" cy="50" r="4" fill="#1c1816"/><circle cx="106" cy="50" r="4" fill="#1c1816"/>
+                <circle cx="82.6" cy="48.4" r="1.3" fill="#fff"/><circle cx="104.6" cy="48.4" r="1.3" fill="#fff"/>
+                <ellipse cx="78" cy="60" rx="6" ry="4" fill="#f8a596" opacity=".75"/>
+                <ellipse cx="112" cy="60" rx="6" ry="4" fill="#f8a596" opacity=".75"/>
+                <path d="M89 59 Q95 65 101 59" stroke="#342822" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+                <text x="95" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="900" fill="url(#manoai-m-grad)">M</text>
               </svg>
             </div>
             <div class="card-body">
-              <div class="card-meta"><span class="pill type-app">تطبيق</span><span class="pill">أحدث نسخة <span class="latin" dir="ltr">1.0</span></span><span class="pill">أندرويد</span></div>
+              <div class="card-meta"><span class="pill type-app">تطبيق</span><span class="pill">أحدث نسخة <span class="latin" dir="ltr">1.1</span></span><span class="pill">أندرويد</span></div>
               <h2><span class="latin" dir="ltr">MANO AI</span> — كل الذكاء الاصطناعي في برنامج واحد</h2>
               <p>اسأل سؤال واحد وإجابات جيميناي وشات جي بي تي وكلود ومانوس تتجمع قدامك، مع تلخيص ومقارنة بين الإجابات — كل أداة بمفتاحك انت.</p>
               <span class="open">التفاصيل والتحميل ←</span>
@@ -1215,25 +1224,35 @@ footer b{color:var(--text);direction:ltr;unicode-bidi:embed}
           <h1><span class="game-name latin" dir="ltr">MANO AI</span><span class="sub" style="color:var(--cyan)">كل الأدوات في برنامج واحد</span></h1>
           <p class="lede">اسأل سؤال واحد، وإجابات جيميناي وشات جي بي تي وكلود ومانوس تتجمع قدامك في كروت، ودوس «لخّص وقارن» عشان تعرف المتفق عليه والمختلف وأدق إجابة. كل أداة بمفتاح API بتاعك انت، وبيتخزن مشفر على تلفونك بس.</p>
           <ul class="badges">
-            <li>أحدث نسخة <b class="latin" dir="ltr">1.0</b></li>
+            <li>أحدث نسخة <b class="latin" dir="ltr">1.1</b></li>
             <li>Gemini · ChatGPT · Claude · Manus</li>
             <li>أندرويد</li>
             <li>عربي</li>
             <li>مفاتيح مشفرة</li>
           </ul>
           <div class="cta">
-            <a class="btn btn-main" href="#" id="manoai-download" download="MANO-AI-v1.0.apk">
-              تحميل MANO AI <span class="latin" dir="ltr">1.0</span> <small>APK · ‏140KB تقريبًا</small>
+            <a class="btn btn-main" href="#" id="manoai-download" download="MANO-AI-v1.1.apk">
+              تحميل MANO AI <span class="latin" dir="ltr">1.1</span> <small>APK · ‏365KB تقريبًا</small>
             </a>
           </div>
           <p class="dl-note">ملف <b>APK</b> للأندرويد — ثبّته مباشرة من المتصفح، وبعدين حط مفاتيحك من الإعدادات. مفتاح جيميناي مجاني وهو أسرع بداية.</p>
           <p class="maker" dir="ltr">by <b>abdelrhman mostafa nagy</b></p>
         </div>
-        <div class="phone-zone"><div class="router-icon" style="background:linear-gradient(160deg,#241a5e,#0b1020)" role="img" aria-label="أيقونة تطبيق MANO AI: نجمة ذكاء اصطناعي">
-          <svg width="130" height="130" viewBox="0 0 190 130" fill="none" aria-hidden="true">
-            <path d="M95 10 L105 50 L145 60 L105 70 L95 110 L85 70 L45 60 L85 50 Z" fill="#fff"/>
-            <circle cx="55" cy="112" r="7" fill="#4285F4"/><circle cx="85" cy="120" r="7" fill="#10A37F"/>
-            <circle cx="115" cy="112" r="7" fill="#D97757"/><circle cx="145" cy="120" r="7" fill="#8B5CF6"/>
+        <div class="phone-zone"><div class="router-icon" style="background:linear-gradient(160deg,#fff8eb,#f6d6be)" role="img" aria-label="أيقونة تطبيق MANO AI: شخصية كريمي ناعمة شبه بي بي بحرف M">
+          <svg width="150" height="150" viewBox="0 0 190 130" fill="none" aria-hidden="true">
+            <defs><linearGradient id="manoai-m-grad2" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#6c5ce7"/><stop offset="1" stop-color="#00b2a0"/>
+                </linearGradient></defs>
+                <ellipse cx="52" cy="86" rx="13" ry="24" fill="#e9dbc2"/>
+                <rect x="58" y="14" width="74" height="106" rx="36" fill="#e9dbc2"/>
+                <ellipse cx="138" cy="86" rx="13" ry="24" fill="#e9dbc2"/>
+                <rect x="70" y="30" width="50" height="40" rx="19" fill="#fff1d8"/>
+                <circle cx="84" cy="50" r="4" fill="#1c1816"/><circle cx="106" cy="50" r="4" fill="#1c1816"/>
+                <circle cx="82.6" cy="48.4" r="1.3" fill="#fff"/><circle cx="104.6" cy="48.4" r="1.3" fill="#fff"/>
+                <ellipse cx="78" cy="60" rx="6" ry="4" fill="#f8a596" opacity=".75"/>
+                <ellipse cx="112" cy="60" rx="6" ry="4" fill="#f8a596" opacity=".75"/>
+                <path d="M89 59 Q95 65 101 59" stroke="#342822" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+                <text x="95" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="900" fill="url(#manoai-m-grad2)">M</text>
           </svg>
         </div></div>
       </div>
@@ -1263,7 +1282,15 @@ footer b{color:var(--text);direction:ltr;unicode-bidi:embed}
         <p class="sec-lede">أحدث نسخة هي اللي تنزّلها.</p>
         <div class="versions">
           <article class="version latest">
-            <div class="vnum">1.0<small>الأحدث</small></div>
+            <div class="vnum">1.1<small>الأحدث</small></div>
+            <div>
+              <h3>MANO AI</h3>
+              <p>أيقونة جديدة: شخصية كريمي ناعمة شبه بي بي بحرف M كبير على بطنها.</p>
+              <p class="meta">MANO AI APK · ‏365KB تقريبًا (373,676 بايت)</p>
+            </div>
+          </article>
+          <article class="version">
+            <div class="vnum">1.0</div>
             <div>
               <h3>MANO AI</h3>
               <p>أول نسخة: جيميناي وشات جي بي تي وكلود ومانوس وأداة مخصصة في برنامج واحد، سؤال واحد وإجابات متجمعة، تلخيص ومقارنة، مفاتيح مشفرة على التلفون، إدخال صوتي وسجل. by abdelrhman mostafa nagy</p>
